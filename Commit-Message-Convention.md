@@ -18,7 +18,7 @@ Message Header
 
 The message header is a single line that contains a succinct description of the change containing a type, an optional scope, and a subject.  
 
-``` ##### <type> ```  
+##### ``` <type> ```  
 * This describes the kind of change that this commit is providing.    
 * feat (feature)  
 * fix (bug fix)  
@@ -28,10 +28,10 @@ The message header is a single line that contains a succinct description of the 
 * test (when adding missing tests)  
 * chore (maintain)  
 
-```##### <scope>```
+##### ```<scope>```
 Scope can be anything specifying the place of the commit change. For example events, kafka, userModel, authorization, authentication, loginPage, etc...  
 
-```##### <subject>```  
+##### ```<subject>```  
 This is a very short description of the change.  
 
 * use imperative, present tense: “change” not “changed” nor “changes”  
